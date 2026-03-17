@@ -1,0 +1,37 @@
+{
+  "literature": {
+    "types": ["Character", "Location", "Event", "Concept", "Literary_Work", "Symbol", "Creature", "Organization"],
+    "learned_types": [],
+    "usage_count": {}
+  },
+  "medicine": {
+    "types": ["Disease", "Symptom", "Treatment", "Drug", "Anatomy", "Procedure", "Test", "Pathogen", "Gene", "Biomarker"],
+    "learned_types": [],
+    "usage_count": {}
+  },
+  "law": {
+    "types": ["Case", "Court", "Judge", "Party", "Law", "Legal_Concept", "Statute", "Precedent", "Legal_Action", "Jurisdiction"],
+    "learned_types": [],
+    "usage_count": {}
+  },
+  "business": {
+    "types": ["Company", "Product", "Person", "Technology", "Market", "Strategy", "Metric", "Event", "Location", "Financial_Instrument"],
+    "learned_types": [],
+    "usage_count": {}
+  },
+  "science": {
+    "types": ["Theory", "Experiment", "Researcher", "Institution", "Method", "Data", "Finding", "Hypothesis", "Variable", "Equipment"],
+    "learned_types": [],
+    "usage_count": {}
+  },
+  "history": {
+    "types": ["Person", "Event", "Location", "Organization", "Time_Period", "Artifact", "Document", "Concept", "War", "Treaty"],
+    "learned_types": [],
+    "usage_count": {}
+  },
+  "technology": {
+    "types": ["Technology", "Product", "Company", "Person", "Concept", "Algorithm", "Protocol", "Standard", "Platform", "Tool"],
+    "learned_types": [],
+    "usage_count": {}
+  }
+}
